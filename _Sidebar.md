@@ -3,11 +3,11 @@
 ### Supported libraries pattern
 
 - [Builder](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Builder)
-- Singleton (contained in Flyweight)
-- Flyweight
-- Chain of Responsibility 
-- Observer(Publish-Subscribe) 
-- State 
+- [Singleton (contained in Flyweight)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Flyweight)
+- [Flyweight](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Flyweight)
+- [Chain of Responsibility](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Chain-of-Responsibility)
+- [Observer(Publish-Subscribe)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Observer(Publish-Subscribe))
+- [State (and StateMachine)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/State-and-StateMachine)
 
 ### Only sample pattern
 
