@@ -20,7 +20,6 @@ Welcome to the design_pattern_for_c wiki
  no-release now
 
 # Support design pattern libraries (Not yet means planning now)
-  Please see https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488 (Japanese website) 
 
 Related to Create:
 
@@ -60,6 +59,7 @@ Related to Construct:
   |Template Method             |  No   | Not yet                   |                               |
   |Visitor                     |  No   | create future             |                               |
 
+  If you want to see detail, please see [here](https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488) (Japanese website) 
 
 # License
   This software is released under the MIT License, see LICENSE.txt.
