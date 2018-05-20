@@ -1,9 +1,8 @@
-Welcome to the design_pattern_for_c wiki
+Welcome to the design_pattern_for_c package wiki
 
-# design_pattern_for_c
-  Libraries for Linux C language to show some design patterns.
+# What's design_pattern_for_c?
+  Libraries package for Linux C language to show some design patterns.
 
-# abstract
   Some C system uses class design as them, but sometimes this code is different of an image of object-oriented programming.
   I think "C system shows design patterns with Goodness of C language". 
   This package is libraries to use some design patterns with Goodness of C language.
