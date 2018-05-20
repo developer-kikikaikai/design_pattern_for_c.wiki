@@ -11,9 +11,9 @@ Simply definition in here:
 
 ## How to show by C?
 
-- Separate this library and plugin libraries. This library construct initialization sequence by using **Builder interface** implemented in plugin libraries.
+- Separate this library and plugin libraries. This library construct initialization sequence by using *Builder interface* implemented in plugin libraries.
 - User only call "construct" API of this library, it is do all by using a plugin library.
-- **Builder interface** can define by user in config file. And a plugin library don't need to implement all interface method if you don't need.
+- *Builder interface* can define by user in config file. And a plugin library don't need to implement all interface method if you don't need.
 
 Please see [here](https://qiita.com/developer-kikikaikai/items/1b42e7a5f96e3766c7a6) (Japanese website) more detail.
 
