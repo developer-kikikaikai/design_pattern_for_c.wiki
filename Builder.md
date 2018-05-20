@@ -61,7 +61,7 @@ If a plugin library has interfaces which can use after `lower_layer_director_con
 This builder library provides this interface class instance by the LowerLayerDirector member `lower_layer_interface`.
 
 
-###*sample*
+### **sample**
 
 
 Situation:
