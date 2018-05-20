@@ -60,7 +60,9 @@ Creating an interface class definition is in [lower_layer_builder.h](https://git
 If a plugin library has interfaces which can use after `lower_layer_director_construct`, please create instance by using `lower_layer_builder_instance_new`.
 This builder library provides this interface class instance by the LowerLayerDirector member `lower_layer_interface`.
 
-###**sample**
+
+###*sample*
+
 
 Situation:
 By using this builder library, User initialize IP address and control connect/disconnect by using a plugin interface.
