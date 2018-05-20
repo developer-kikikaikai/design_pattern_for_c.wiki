@@ -19,7 +19,22 @@ Welcome to the design_pattern_for_c package wiki
 # Version 
  no-release now
 
-# Support design pattern libraries
+# Support libraries
+
+- Builder
+- Singleton (contained in Flyweight)
+- Flyweight
+- Chain of Responsibility 
+- Observer(Publish-Subscribe) 
+- State 
+
+Future
+
+- Prototype (I want to create library)
+
+Almost of other pattern will create sample.
+
+# Detail: all design pattern libraries
 
 Not yet means planning now
 
