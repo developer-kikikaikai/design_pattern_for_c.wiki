@@ -55,7 +55,7 @@ llbuilder_initial_name_2
 
 **`an interface class after using construct`**
 
-Creating an interface class definition is in [lower_layer_builder.h](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/builder/include/lower_layer_builder.h)/
+Creating an interface class definition is in [lower_layer_builder.h](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/builder/include/lower_layer_builder.h)
 
 If a plugin library has interfaces which can use after `lower_layer_director_construct`, please create instance by using `lower_layer_builder_instance_new`.
 This builder library provides this interface class instance by the LowerLayerDirector member `lower_layer_interface`.
