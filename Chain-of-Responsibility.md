@@ -13,7 +13,7 @@ Simply definition in here:
 
 writting now...
 
-Please see [here](https://qiita.com/developer-kikikaikai/items/8a954edd6d446737bbc9) (Japanese website) more detail.
+Please see [here](https://qiita.com/developer-kikikaikai/items/3dc3be0e09da449df7fd) (Japanese website) more detail.
 
 ## design
 
