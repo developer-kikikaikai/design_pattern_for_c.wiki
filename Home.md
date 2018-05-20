@@ -19,7 +19,9 @@ Welcome to the design_pattern_for_c wiki
 # Version 
  no-release now
 
-# Support design pattern libraries (Not yet means planning now)
+# Support design pattern libraries
+
+Not yet means planning now
 
 Related to Create:
 
