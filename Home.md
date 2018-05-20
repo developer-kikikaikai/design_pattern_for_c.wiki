@@ -62,5 +62,5 @@ Related to Construct:
   If you want to see detail, please see [here](https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488) (Japanese website) 
 
 # License
-  This software is released under the MIT License, see LICENSE.txt.
+  This software is released under the MIT License, see [LICENSE file in this library](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/LICENSE).
 
