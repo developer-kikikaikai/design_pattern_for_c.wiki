@@ -13,4 +13,4 @@
 
 ### Reference (base of this package)
 
-[here] (https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488) (On Japanese website Qiita)
+[here](https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488) (On Japanese website Qiita)
