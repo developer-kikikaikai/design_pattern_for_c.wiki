@@ -14,11 +14,11 @@ Welcome to the design_pattern_for_c package wiki
 
 # How to use
   Build:
-  1. configure
+  1. ./configure
   2. make
-  libraries are in dir/lib/.libs
+  3. sudo make install
 
-  #Now updating usage
+  Headers and libraries are installed in prefix dir (default: /usr/local/lib)
 
 # Version 
  no-release now
