@@ -5,7 +5,7 @@ Welcome to the design_pattern_for_c package wiki
 
   Some C system uses class design as them, but sometimes this code is different of an image of object-oriented programming.
   I think "*C system shows design patterns with Goodness of C language*". 
-  In other words, I think *C system mix a strong point of design patterns and ownself (not only to express patterns)*. 
+  In other words, *C system mix a strong point of design patterns and C language (not only to express patterns)*. 
 
   This package may helps to use some design patterns with Goodness of C language.
 
