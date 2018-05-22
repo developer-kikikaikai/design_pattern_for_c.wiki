@@ -20,7 +20,7 @@ Welcome to the design_pattern_for_c package wiki
   2. make
   3. sudo make install
 
-  Headers and libraries are installed in prefix dir (default: /usr/local/lib)
+  Headers and libraries are installed in prefix dir (default: /usr/local/)
 
 # Latest Version 
  v0.0.1 pre-release.
