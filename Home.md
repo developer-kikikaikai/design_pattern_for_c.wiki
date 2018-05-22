@@ -13,7 +13,7 @@ Welcome to the design_pattern_for_c package wiki
 
 # How to use
   Download:
-  Please download from [here] (https://github.com/developer-kikikaikai/design_pattern_for_c/releases).
+  Please download from [here](https://github.com/developer-kikikaikai/design_pattern_for_c/releases).
 
   Build:
   1. ./configure
