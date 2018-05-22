@@ -13,6 +13,9 @@ Welcome to the design_pattern_for_c package wiki
   This package may helps you to use some design patterns with Goodness of C language.
 
 # How to use
+  Download:
+  Please 
+
   Build:
   1. ./configure
   2. make
@@ -20,8 +23,8 @@ Welcome to the design_pattern_for_c package wiki
 
   Headers and libraries are installed in prefix dir (default: /usr/local/lib)
 
-# Version 
- no-release now
+# Latest Version 
+ v0.0.1 pre-release.
 
 # Support libraries
 
@@ -84,7 +87,9 @@ Related to Construct:
 
 # Detail of libraries code
 
-If you want to see detail of code, please see [doxgen file in here](https://github.com/developer-kikikaikai/design_pattern_for_c_doc)
+If you want to see detail of code, please see [doxgen file in here](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/)
+
+
 
 # License
   This software is released under the MIT License, see [LICENSE file in this package](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/LICENSE).
