@@ -9,7 +9,6 @@ Welcome to the design_pattern_for_c package wiki
 
   In other words, *C system mix a strong point of design patterns and C language (not just an imitation of patterns)*. 
 
-
   This package may helps you to use some design patterns with Goodness of C language.
 
 # How to use
@@ -25,6 +24,7 @@ Welcome to the design_pattern_for_c package wiki
 
 # Latest Version 
  v0.0.1 pre-release.
+ Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/releases).
 
 # Support libraries
 
