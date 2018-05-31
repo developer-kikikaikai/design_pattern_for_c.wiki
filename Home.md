@@ -38,6 +38,7 @@ Welcome to the design_pattern_for_c package wiki
 Future
 
 - Prototype (I want to create library)
+- Threadpool (with File disctriptor)
 
 Almost of other pattern will create sample.
 
