@@ -18,7 +18,7 @@ So this library show Threadpool pattern as "File desctipror" event thread Load B
 You can create base thread, and add many FD's in those threads.
 You only have to create callback API related to FD.
 
-Please see [here (writiing now]() (Japanese website) more detail.
+Please see [here](https://qiita.com/developer-kikikaikai/items/3b9c3e8a89906e428d5a) (Japanese website) more detail.
 
 ## design
 
