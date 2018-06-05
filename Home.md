@@ -22,6 +22,9 @@ Welcome to the design_pattern_for_c package wiki
 
   Headers and libraries are installed in prefix dir (default: /usr/local/)
 
+  To use Threadpool, please install libevent.
+   apt install libevent or compile by github code https://github.com/libevent/libevent/tree/master/
+
 # Latest Version 
  v0.0.1 pre-release.
  Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/releases).
@@ -34,11 +37,11 @@ Welcome to the design_pattern_for_c package wiki
 - Chain of Responsibility 
 - Observer(Publish-Subscribe) 
 - State 
+- Threadpool (with File disctriptor)
 
 Future
 
 - Prototype (I want to create library)
-- Threadpool (with File disctriptor)
 
 Almost of other pattern will create sample.
 
