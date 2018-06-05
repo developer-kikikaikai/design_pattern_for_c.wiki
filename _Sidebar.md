@@ -9,6 +9,7 @@
 - [Observer(Publish-Subscribe)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Observer(Publish-Subscribe))
 - [State (and StateMachine)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/State-and-StateMachine)
 - Prototype
+- [Threadpool (with FD)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Threadpool-(with-FD))
 
 ### Only sample pattern
 
