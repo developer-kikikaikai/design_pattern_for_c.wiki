@@ -22,7 +22,7 @@ Welcome to the design_pattern_for_c package wiki
 
   Headers and libraries are installed in prefix dir (default: /usr/local/)
 
-  To use Threadpool, please install libevent.
+  To use Threadpool, please install libevent (event2).
    apt install libevent or compile by github code https://github.com/libevent/libevent/tree/master/
 
 # Latest Version 
