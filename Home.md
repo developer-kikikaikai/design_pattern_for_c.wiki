@@ -88,11 +88,16 @@ Related to Behavior:
   |Template Method             |  No   | Not yet                   |                               |
   |Visitor                     |  No   | create future             |                               |
 
-Other:
+Related to Multi thread:
 
   |name                        |support| exist sample              |  other                        |
   |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
   |Threadpool                  |  Yes  | see threadpool            |                               |
+
+Other:
+
+  |name                        |support| exist sample              |  other                        |
+  |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
   |Memorypool                  |  Yes  | see memorypool            |                               |
 
   If you want to see detail, please see [here](https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488) (Japanese website) 
