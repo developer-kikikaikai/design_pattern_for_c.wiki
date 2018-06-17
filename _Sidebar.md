@@ -11,6 +11,10 @@
 - Prototype
 - [Threadpool (with FD)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Threadpool-(with-FD))
 
+### Supported libraries (not design pattern, but famous design)
+
+- [MemoryPool](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/MemoryPool)
+
 ### Only sample pattern
 
 Now I don't write wiki, only add link of Japanese website **Qiita**.
