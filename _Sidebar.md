@@ -11,7 +11,7 @@
 - Prototype
 - [Threadpool (with FD)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Threadpool-(with-FD))
 
-### Supported libraries (not design pattern, but famous design)
+### Supported libraries of famous design
 
 - [MemoryPool](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/MemoryPool)
 
