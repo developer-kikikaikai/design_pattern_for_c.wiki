@@ -37,11 +37,12 @@ Welcome to the design_pattern_for_c package wiki
 - Chain of Responsibility 
 - Observer(Publish-Subscribe) 
 - State 
-- Threadpool (with File disctriptor)
 
 Future
 
-- Prototype (I want to create library)
+- Threadpool (with File disctriptor)  (add in master)
+- Memorypool (add in master)
+- Prototype
 
 Almost of other pattern will create sample.
 
@@ -71,7 +72,7 @@ Related to Construct:
   |Facade          |  No   | create future |                                            |
   |Proxy           |  No   | see proxy     | Please switch by library/dlopen/LD_PRELOAD |
 
-Related to Construct:
+Related to Behavior:
 
   |name                        |support| exist sample              |  other                        |
   |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
@@ -86,6 +87,13 @@ Related to Construct:
   |Strategy                    |  No   | create future             |                               |
   |Template Method             |  No   | Not yet                   |                               |
   |Visitor                     |  No   | create future             |                               |
+
+Other:
+
+  |name                        |support| exist sample              |  other                        |
+  |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
+  |Threadpool                  |  Yes  | see threadpool            |                               |
+  |Memorypool                  |  Yes  | see memorypool            |                               |
 
   If you want to see detail, please see [here](https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488) (Japanese website) 
 
