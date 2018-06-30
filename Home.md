@@ -31,6 +31,8 @@ Welcome to the design_pattern_for_c package wiki
 
 # Support libraries
 
+latest version
+
 - Builder
 - Singleton (contained in Flyweight)
 - Flyweight
@@ -38,25 +40,25 @@ Welcome to the design_pattern_for_c package wiki
 - Observer(Publish-Subscribe) 
 - State 
 
-Future
+Next version
 
 - Threadpool (with File disctriptor)  (add in master)
 - Memorypool (add in master)
-- Prototype
+- Prototype (add in master)
 
 Almost of other pattern will create sample.
 
 # Detail: all design pattern libraries
 
-Not yet means planning now
+*Not yet* means planning now
 
 Related to Create:
 
   |name            |support| exist sample  |  other             |
   |:---------------|:-----:|:-------------:|:------------------:|
   |Builder         |  Yes  | see builder   |                    |
-  |Singleton       |  Yes  | see flyweight | wrapp in Flyweight |
-  |Prototype       |Not yet| create future |                    |
+  |Singleton       |  Yes  | see flyweight | wrap in Flyweight  |
+  |Prototype       |  Yes  | see prototype |                    |
   |Abstract Factory|  No   | create future |                    |
   |Factory Method  |  No   | create future |                    |
 
@@ -98,7 +100,7 @@ Other:
 
   |name                        |support| exist sample              |  other                        |
   |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
-  |Memorypool                  |  Yes  | see memorypool            |                               |
+  |Memorypool                  |  Yes  | see memorypool            | Also it can use as Prototype  |
 
   If you want to see detail, please see [here](https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488) (Japanese website) 
 
