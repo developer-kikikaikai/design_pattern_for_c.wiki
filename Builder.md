@@ -115,21 +115,22 @@ struct device_plugin_interface {
 };
 ```
 
-Plugin side:
- After success to construct, please use connect/disconnect to start connecting/disconnecting internet.
+- Plugin side:
+    - After success to construct, please use connect/disconnect to start connecting/disconnecting internet.
+      By using it, User can only construct both devices, choose device and connect by using this interface.
 
-By using it, User can only construct both devices, choose device and connect by using this interface.
+- User side:
+    - IP? Devie? I don't know. It is up to `lower_layer_director`!
 
-User side:
- IP? Devie? I don't know. It is up to `lower_layer_director`!
-
-[samle user side code](https://github.com/developer-kikikaikai/design_pattern_for_c/tree/master/builder/test) and [plugin, conf](https://github.com/developer-kikikaikai/design_pattern_for_c/tree/master/builder/sample_plugin)
+[sample user side code](https://github.com/developer-kikikaikai/design_pattern_for_c/tree/master/builder/test) and [plugin, conf](https://github.com/developer-kikikaikai/design_pattern_for_c/tree/master/builder/sample_plugin)
 
 This is sample, so real device can't work this plugin :)
 
 A test program run without option => wifi, with option => OSS support device(ethernet).
 
 ### Operating environment
+
+Support Linux
 
 I check:
 Ubuntu 18.04 Desktop
