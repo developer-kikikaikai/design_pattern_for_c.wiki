@@ -56,9 +56,9 @@ Related to Create:
 
   |name            |support| exist sample  |  other             |
   |:---------------|:-----:|:-------------:|:------------------:|
-  |Builder         |  Yes  | see builder   |                    |
-  |Singleton       |  Yes  | see flyweight | wrap in Flyweight  |
-  |Prototype       |  Yes  | see prototype |                    |
+  |[Builder](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Builder)         |  Yes  | see builder code  |                    |
+  |[Singleton](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Flyweight#other-singleton)       |  Yes  | see flyweight code | wrap in Flyweight  |
+  |[Prototype](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Prototype)       |  Yes  | see prototype code |                    |
   |Abstract Factory|  No   | create future |                    |
   |Factory Method  |  No   | create future |                    |
 
@@ -66,23 +66,23 @@ Related to Construct:
 
   |name            |support| exist sample  |  other                                     |
   |:---------------|:-----:|:-------------:|:------------------------------------------:|
-  |Flyweight       |  Yes  | see flyweight |                                            |
+  |[Flyweight](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Flyweight)      |  Yes  | see flyweight code |                                            |
   |Adapter         |  No   | create future |                                            |
   |Bridge          |  No   | create future |                                            |
   |Composite       |  No   |   No          | Please use a tree or a list as dp_list.h   |
   |Decorator       |  No   | create future |                                            |
   |Facade          |  No   | create future |                                            |
-  |Proxy           |  No   | see proxy     | Please switch by library/dlopen/LD_PRELOAD |
+  |Proxy           |  No   | see proxy code     | Please switch by library/dlopen/LD_PRELOAD |
 
 Related to Behavior:
 
   |name                        |support| exist sample              |  other                        |
   |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
-  |Chain of Responsibility     |  Yes  | see ChainOfResponsibility |                               |
-  |Observer(Publish-Subscribe) |  Yes  | see publisher             |                               |
-  |State                       |  Yes  | see state                 | State and StateMachine lib    |
+  |[Chain of Responsibility](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Chain-of-Responsibility)     |  Yes  | see chain_of_responsibility code |                               |
+  |[Observer(Publish-Subscribe)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Observer(Publish-Subscribe)) |  Yes  | see publisher code            |                               |
+  |[State](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/State-and-StateMachine)                       |  Yes  | see state code                 | State and StateMachine lib    |
   |Command                     |Not yet| create future             |                               |
-  |Mediator                    |  No   | see mediator              |                               |
+  |Mediator                    |  No   | see mediator code                               |                               |
   |Interpreter                 |  No   | No                        | There is no skill             |
   |Iterator                    |  No   | No                        | Please use list as dp_list.h  |
   |Memento                     |  No   | create future             |                               |
@@ -94,13 +94,13 @@ Related to Multi thread:
 
   |name                        |support| exist sample              |  other                        |
   |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
-  |Threadpool                  |  Yes  | see threadpool            |                               |
+  |[Threadpool](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Threadpool-(with-FD))                  |  Yes  | see threadpool code                             |                               |
 
 Other:
 
   |name                        |support| exist sample              |  other                        |
   |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
-  |Memorypool                  |  Yes  | see memorypool            | Also it can use as Prototype  |
+  |[Memorypool](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/MemoryPool)                  |  Yes  | see memorypool  code                            | Also it can use as Prototype  |
 
   If you want to see detail, please see [here](https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488) (Japanese website) 
 
