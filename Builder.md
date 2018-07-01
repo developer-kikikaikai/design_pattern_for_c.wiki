@@ -7,7 +7,7 @@ And this library contains my preference, and maybe custom pattern for my prefere
 
 Simply definition in here:
 
-- To use this class design pattern, easy to use complex initialization of some class.
+- By using this class design pattern, easy to use complex initialization of some class.
 
 ## How to show by C?
 
