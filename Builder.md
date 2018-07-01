@@ -133,6 +133,6 @@ A test program run without option => wifi, with option => OSS support device(eth
 Support Linux
 
 I check:
-Ubuntu 18.04 Desktop
-Ubuntu 14.04 Desktop
-Cent OS5.1 Desktop
+- Ubuntu 18.04 Desktop
+- Ubuntu 14.04 Desktop
+- Cent OS5.1 Desktop
