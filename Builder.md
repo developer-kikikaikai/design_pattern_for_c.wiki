@@ -21,7 +21,7 @@ Please see [here](https://qiita.com/developer-kikikaikai/items/1b42e7a5f96e3766c
 
 ### Class
 
-<img width="1158" alt="builder_lib_real.png" src="https://qiita-image-store.s3.amazonaws.com/0/252277/d4f7784e-4665-f43a-f13c-1edfc557cb06.png">
+<img width="1158" alt="builder_lib_real.png" src="https://github.com/developer-kikikaikai/design_pattern_for_c_doc/blob/master/base_classdesign/builder.png">
 
 
 ### API Definition
