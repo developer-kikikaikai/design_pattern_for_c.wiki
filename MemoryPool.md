@@ -13,17 +13,19 @@ Simply definition in here:
 ## How to show by C?
 
 Store list of allocated data. To search fast, data size is *modified to 2^x bit size*.
-
 like following:
 
-<img width="1000" alt="hhs_init.png" src="https://qiita-image-store.s3.amazonaws.com/0/252277/40da43c9-83eb-c23f-a297-8b155d7b5735.png">
+<img width="700" alt="init.png" src="https://github.com/developer-kikikaikai/design_pattern_for_c_doc/blob/master/base_classdesign/mempool/memorypool_init.png">
 
-When init/get memory:
-<img width="1000" alt="初期構想_free.png" src="https://qiita-image-store.s3.amazonaws.com/0/252277/e555b6d2-741f-c35f-c957-559d21d12398.png">
+And memory instances update by using input constructor if you want.
+
+When get memory:
+
+<img width="700" alt="get.png" src="https://github.com/developer-kikikaikai/design_pattern_for_c_doc/blob/master/base_classdesign/mempool/mempool_get.png">
 
 When release memory:
 
-<img width="1000" alt="hhs_free.png" src="https://qiita-image-store.s3.amazonaws.com/0/252277/472ef84d-23cb-e83a-8438-ef763339e11e.png">
+<img width="700" alt="relrease.png" src="https://github.com/developer-kikikaikai/design_pattern_for_c_doc/blob/master/base_classdesign/mempool/mempool_release.png">
 
 
 ## design
