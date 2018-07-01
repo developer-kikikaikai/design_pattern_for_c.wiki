@@ -8,10 +8,10 @@ And this library contains my preference, and maybe custom pattern for my prefere
 Simply definition in here:
 
 *State*
-- To use this class design pattern, user always can use methods related to a state only change the state. (Don't need to care a relationship of states and methods after an initialization).
+- By using this class design pattern, user always can use methods related to a state only change the state. (Don't need to care a relationship of states and methods after an initialization).
 
 *StateMachine*
-- To use this class design pattern, if user notify an event, an StateMachine calls methods related to a state only change the state of the StateMachine. (Don't need to care a relationship of states, methods and events after an initialization).
+- By using this class design pattern, if user notify an event, an StateMachine calls methods related to a state only change the state of the StateMachine. (Don't need to care a relationship of states, methods and events after an initialization).
 
 ## How to show by C?
 
