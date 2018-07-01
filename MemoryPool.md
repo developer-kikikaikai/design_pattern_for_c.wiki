@@ -12,7 +12,7 @@ Simply definition in here:
 
 ## How to show by C?
 
-Store list of allocated data. To search fast, data size is *modified to 2^x bit size*.
+Store list of allocated data, which size modify *modified to 2^x bit size*.
 like following:
 
 <img width="700" alt="init.png" src="https://github.com/developer-kikikaikai/design_pattern_for_c_doc/blob/master/base_classdesign/mempool/memorypool_init.png">
