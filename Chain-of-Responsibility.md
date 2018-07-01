@@ -7,7 +7,7 @@ And this library contains my preference, and maybe custom pattern for my prefere
 
 Simply definition in here:
 
-- To use this class design pattern, user can reuse create a chain of classes which continue to call next class's method to an end condition.
+- By using this class design pattern, user can reuse create a chain of classes which continue to call next class's method to an end condition.
 
 ## How to show by C?
 
