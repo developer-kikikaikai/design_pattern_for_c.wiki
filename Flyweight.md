@@ -28,10 +28,10 @@ Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/b
 
 ### How to use:
 
-1. Register class and create FlyweightFactory class instance by using flyweight_factory_new.(equall_operand use an equivalence decision. If equall_operand always return 1, this is Singleton).
-2. Get instance of class by using flyweight_get. Library compare a request class instance (related to constructor parameter) and created instance by using equall_operand. If there are same, library return same instance. Otherwise library create, store and return new instance.
-3. After using instances, please call flyweight_factory_free to free instance.
-4. You can set instance data by using flyweight_set if you want.
+1. Register class and create `FlyweightFactory` class instance to call `flyweight_factory_new`.(`equall_operand` use an equivalence decision. If `equall_operand` always return 1, this is Singleton).
+2. Get instance of class by using `flyweight_get`. Library compare a request class instance (related to constructor parameter) and created instance by using `equall_operand`. If there are same, library return same instance. Otherwise library create, store and return new instance.
+3. After using instances, please call `flyweight_factory_free` to free instance.
+4. You can set instance data by using `flyweight_set` if you want.
 
 #### sample
 
@@ -46,10 +46,10 @@ struct testclass1_input {
 };
 ```
 
-And there are two equall operand. equall_operand_onlyid and equall_operand_member.
+And there are two equall operand. `equall_operand_onlyid` and `equall_operand_member`.
 
-- FlyweightFactory with equall_operand_member => same instance means "all member is same".
-- FlyweightFactory with equall_operand_onlyid => same instance means "only id is same".
+- `FlyweightFactory` with `equall_operand_member` => same instance means "all member is same".
+- `FlyweightFactory` with `equall_operand_onlyid` => same instance means "only id is same".
 
 test_methodsclass.c is test code for checking those two cases.
 
@@ -58,6 +58,6 @@ test_methodsclass.c is test code for checking those two cases.
 Support Linux
 
 I check:
-Ubuntu 18.04 Desktop
-Ubuntu 14.04 Desktop
-Cent OS5.1 Desktop
+- Ubuntu 18.04 Desktop
+- Ubuntu 14.04 Desktop
+- Cent OS5.1 Desktop
