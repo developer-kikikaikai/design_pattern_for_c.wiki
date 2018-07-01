@@ -7,7 +7,7 @@ And this library contains my preference, and maybe custom pattern for my prefere
 
 Simply definition in here:
 
-- To use this class design pattern, user can reuse a same instance if it satisfy the equivalent condition.
+- By using this class design pattern, user can reuse a same instance if it satisfy the equivalent condition.
 
 ## How to show by C?
 
