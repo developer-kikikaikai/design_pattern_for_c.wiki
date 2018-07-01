@@ -7,7 +7,7 @@ And this library contains my preference, and maybe custom pattern for my prefere
 
 Simply definition in here:
 
-- To use this, user can get allocated memory smoothly. This allocated memory is managed in this.
+- By using this, user can get allocated memory smoothly. This allocated memory is managed in this.
 - It can use like a prototype to use constructor.
 
 ## How to show by C?
