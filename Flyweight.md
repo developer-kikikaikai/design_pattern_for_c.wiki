@@ -53,6 +53,10 @@ And there are two equall operand. `equall_operand_onlyid` and `equall_operand_me
 
 test_methodsclass.c is test code for checking those two cases.
 
+### Other: Singleton
+
+You can use `Singleton` to call `flyweight_factory_new` with `equall_operand` which always return 1.
+
 ### Operating environment
 
 Support Linux
