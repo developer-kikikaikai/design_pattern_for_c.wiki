@@ -20,7 +20,7 @@ Please see [here](https://qiita.com/developer-kikikaikai/items/3e4e950dd1ebd2050
 
 ### Class
 
-<img width="1312" alt="flyweight_jp.png" src="https://qiita-image-store.s3.amazonaws.com/0/252277/3f11c3f3-7c06-a353-bdb5-4843bde6ee89.png">
+<img width="1312" alt="flyweight_jp.png" src="https://github.com/developer-kikikaikai/design_pattern_for_c_doc/blob/master/base_classdesign/flyweight.png">
 
 ### API Definition
 
