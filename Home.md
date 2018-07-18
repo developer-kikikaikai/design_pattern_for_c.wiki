@@ -24,8 +24,10 @@ Welcome to the design_pattern_for_c package wiki
 
   If you want to use Threadpool with libevent (event2), please install it.
 
-  `apt install libevent`
+  `apt install libevent-dev`
 or compile by github code https://github.com/libevent/libevent/tree/master/
+
+  If you want to use Threadpool with libev, please install it `apt install libev4`. libevent_if_libev plugin will be built.
 
 # Latest Version 
  v0.0.1 pre-release, 1.0.0 soon.
