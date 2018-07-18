@@ -15,19 +15,38 @@ Welcome to the design_pattern_for_c package wiki
   Download:
   Please download from [here](https://github.com/developer-kikikaikai/design_pattern_for_c/releases).
 
+  Before build:
+  1. Please install gcc, autoconf libtool
+     Debian: apt install autoconf libtool
+     Redhat: yum install gcc autoconf libtool
+
+  2. Please install libevent if you want to use plugin of libevent.
+     Debian: apt install libevent-dev
+     Redhat: yum install libev libevent-devel (include libevent)
+
+     If you don't want to use it, please add configure option --disable-threadpool-libevent
+
+  3. Please install libev if you want to use plugin of libev. (Please care this plugin libevent_if_libev is GPL License).
+     Debian: apt install libev4
+     Redhat: yum install libev libev-devel
+
+     If you don't want to use it, please add configure option --disable-threadpool-libev    
+
   Build:
   1. ./configure
+     (or ./configure --disable-threadpool-libev --disable-threadpool-libevent)
   2. make
   3. sudo make install
 
+  If you failed to make, as "[aclocal.m4]" error, please call ./autogen.sh before calling configure.
+
   Headers and libraries are installed in prefix dir (default: /usr/local/)
 
-  If you want to use Threadpool with libevent (event2), please install it.
+  Option:
+  - You can choose to disable package libraries with --without-XXX option.
+    Ex. ./configure --without-builder
 
-  `apt install libevent-dev`
-or compile by github code https://github.com/libevent/libevent/tree/master/
-
-  If you want to use Threadpool with libev, please install it `apt install libev4`. libevent_if_libev plugin will be built.
+ - I checked Debian=> Ubuntu 18.04, Redhat=>CentOS 7.5.1804
 
 # Latest Version 
  v0.0.1 pre-release, 1.0.0 soon.
