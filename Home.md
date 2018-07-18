@@ -111,4 +111,5 @@ If you want to see detail of code, please see [doxgen file in here](https://deve
 
 # License
   Almost of this software is released under the MIT License, see [LICENSE file in this package](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/LICENSE).
+
   Only libevent_if_libev.so plugin is released under the GNU General Public License ("GPL") version 2 or any later version. Please see [LICENSE.GPL](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/LICENSE.GPL)
