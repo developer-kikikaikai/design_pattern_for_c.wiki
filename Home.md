@@ -28,12 +28,14 @@ Welcome to the design_pattern_for_c package wiki
 or compile by github code https://github.com/libevent/libevent/tree/master/
 
 # Latest Version 
- v0.0.1 pre-release.
+ v0.0.1 pre-release, 1.0.0 soon.
  Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/releases).
 
 # Support libraries
 
 latest version
+
+# Support libraries
 
 - Builder
 - Singleton (contained in Flyweight)
@@ -41,14 +43,9 @@ latest version
 - Chain of Responsibility 
 - Observer(Publish-Subscribe) 
 - State 
-
-Next version
-
-- Threadpool (with File disctriptor)  (add in master)
-- Memorypool (add in master)
-- Prototype (add in master)
-
-Almost of other pattern will create sample.
+- Threadpool (with File disctriptor)
+- Memorypool
+- Prototype
 
 # Detail: all design pattern libraries
 
@@ -111,4 +108,5 @@ Other:
 If you want to see detail of code, please see [doxgen file in here](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/)
 
 # License
-  This software is released under the MIT License, see [LICENSE file in this package](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/LICENSE).
+  Almost of this software is released under the MIT License, see [LICENSE file in this package](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/LICENSE).
+  Only libevent_if_libev.so plugin is released under the GNU General Public License ("GPL") version 2 or any later version. Please see [LICENSE.GPL](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/LICENSE.GPL)
