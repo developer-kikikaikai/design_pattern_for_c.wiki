@@ -17,34 +17,34 @@ Welcome to the design_pattern_for_c package wiki
 
   Before build:
   1. Please install gcc, autoconf libtool
-     Debian: apt install autoconf libtool
-     Redhat: yum install gcc autoconf libtool
+     Debian: `apt install autoconf libtool`
+     Redhat: `yum install gcc autoconf libtool`
 
   2. Please install libevent if you want to use plugin of libevent.
-     Debian: apt install libevent-dev
-     Redhat: yum install libev libevent-devel (include libevent)
+     Debian: `apt install libevent-dev`
+     Redhat: `yum install libev libevent-devel` (include libevent)
 
-     If you don't want to use it, please add configure option --disable-threadpool-libevent
+     If you don't want to use it, please add configure option `--disable-threadpool-libevent`
 
   3. Please install libev if you want to use plugin of libev. (Please care this plugin libevent_if_libev is GPL License).
-     Debian: apt install libev4
-     Redhat: yum install libev libev-devel
+     Debian: `apt install libev4`
+     Redhat: `yum install libev libev-devel`
 
-     If you don't want to use it, please add configure option --disable-threadpool-libev    
+     If you don't want to use it, please add configure option `--disable-threadpool-libev`
 
   Build:
-  1. ./configure
-     (or ./configure --disable-threadpool-libev --disable-threadpool-libevent)
-  2. make
-  3. sudo make install
+  1. `./configure`
+     (or `./configure --disable-threadpool-libev --disable-threadpool-libevent`)
+  2. `make`
+  3. `sudo make install`
 
-  If you failed to make, as "[aclocal.m4]" error, please call ./autogen.sh before calling configure.
+  If you failed to make, as "[aclocal.m4]" error, please call `./autogen.sh` before calling configure.
 
-  Headers and libraries are installed in prefix dir (default: /usr/local/)
+  Headers and libraries are installed in prefix dir (default: `/usr/local/`)
 
   Option:
-  - You can choose to disable package libraries with --without-XXX option.
-    Ex. ./configure --without-builder
+  - You can choose to disable package libraries with `--without-XXX` option.
+    Ex. `./configure --without-builder`
 
  - I checked Debian=> Ubuntu 18.04, Redhat=>CentOS 7.5.1804
 
