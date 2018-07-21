@@ -34,6 +34,11 @@ When release memory:
 
 Only MemoryPool class which has allocated memory list as above.
 
+### API Definition
+
+Please see [Doxygen](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/memorypool_8h.html).
+Raw code is [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/memorypool/include/memorypool.h)
+
 ### How to use:
 
 1. to call `mpool_create`, Create `MemoryPool` instance (has list of allocate memory pointer initialize by `constructor`)
