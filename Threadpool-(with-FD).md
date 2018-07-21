@@ -117,12 +117,17 @@ Note that you have to call `event_tpool_del` before close FD.
 
 ### Other:
 
-You can choose event algorithm.
-Now support select(default), epoll and libevent. Please set `./configure --with-threadpool-event=XXX` if you want to change event algorithm.
+You can choose event algorithm at new API.
+Now support select, epoll, libevent and libev API.
 
 If you use libevent, you have to install libevent (event2). 
-Apt install libevent or compile by github code
+apt install libevent-dev or compile by github code
 https://github.com/libevent/libevent/tree/master/
+
+If you use libev, you have to install libev4 (event2). 
+apt install libev4
+
+If you want to disable some plugins, please set `./configure --disable-threadpool-XXX`.
 
 ### Operating environment
 
