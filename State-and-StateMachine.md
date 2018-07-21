@@ -39,11 +39,13 @@ Please see [here](https://qiita.com/developer-kikikaikai/items/65b22bbbfacce53f0
 
 *State*
 
-Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/state/include/state_manager.h)
+Please see [Doxygen](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/state__manager_8h.html).
+Raw code is [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/state/include/state_manager.h)
 
 *StateMachine*
 
-Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/state/include/state_machine.h)
+Please see [Doxygen](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/state__machine_8h.html).
+Raw code is [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/state/include/state_machine.h)
 
 ### How to use:
 
