@@ -77,6 +77,5 @@ int test_add_call_onename() {
 Support Linux
 
 I check:
-
-- Ubuntu 18.04 Desktop
-- CentOS 7.5.1804
+- Ubuntu(18.04 Desktop)
+- Cent OS(7.5.1804)
