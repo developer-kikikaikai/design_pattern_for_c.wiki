@@ -26,7 +26,7 @@ Please see [here](https://qiita.com/developer-kikikaikai/items/3b9c3e8a89906e428
 
 <img width="1000" alt="threadpool_v100.png" src="https://qiita-image-store.s3.amazonaws.com/0/252277/18efcfb8-e338-0397-d33b-4db4e30f0dff.png">
 
-* About TpoolEventIF, user a choose what plugin library do you want to use.
+About TpoolEventIF, user a choose what plugin library do you want to use.
 Current support:
 
 - select
