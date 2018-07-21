@@ -50,4 +50,5 @@ Please see [test code](https://github.com/developer-kikikaikai/design_pattern_fo
 Support Linux
 
 I check:
-- Ubuntu 18.04 Desktop
+- Ubuntu(18.04 Desktop)
+- Cent OS(7.5.1804)
