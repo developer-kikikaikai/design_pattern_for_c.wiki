@@ -40,7 +40,8 @@ Current support:
 
 ### API Definition
 
-Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/threadpool/include/event_threadpool.h)
+Please see [Doxygen](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/event__threadpool_8h.html).
+Raw code is [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/threadpool/include/event_threadpool.h)
 
 ### How to use:
 
