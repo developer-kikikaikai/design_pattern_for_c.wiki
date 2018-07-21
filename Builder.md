@@ -132,6 +132,5 @@ A test program run without option => wifi, with option => OSS support device(eth
 Support Linux
 
 I check:
-I check:
 - Ubuntu(18.04 Desktop)
 - Cent OS(7.5.1804)
