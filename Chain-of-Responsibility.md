@@ -26,7 +26,8 @@ Base image:
 
 ### API Definition
 
-Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/chain_of_responsibility/include/chain_of_responsibility.h)
+Please see [Doxygen](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/chain_of_responsibility_8h.html).
+Raw code is [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/chain_of_responsibility/include/chain_of_responsibility.h)
 
 ### How to use:
 
