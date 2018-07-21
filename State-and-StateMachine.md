@@ -207,6 +207,5 @@ API `state_machine_new` register StateMachine on thread managed by `EventTPoolMa
 Support Linux
 
 I check:
-Ubuntu 18.04 Desktop
-Ubuntu 14.04 Desktop
-Cent OS5.1 Desktop
+- Ubuntu(18.04 Desktop)
+- Cent OS(7.5.1804)
