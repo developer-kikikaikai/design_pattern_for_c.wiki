@@ -34,7 +34,7 @@ Raw code is [here](https://github.com/developer-kikikaikai/design_pattern_for_c/
 3. Clone prototype by `prototype_clone`, and free it by `prototype_free`
 4. Unregister `prototype_unregister` or free all by `prototype_manager_free`.
 
-###sample
+### sample
 
 Please see [testcode](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/prototype/test/main.c).
 
@@ -90,7 +90,7 @@ static void * test_msgdata_deep_copy(void * base, size_t base_length) {
 }
 ```
 
-###Operationg environment
+### Operationg environment
 
 Support Linux
 
