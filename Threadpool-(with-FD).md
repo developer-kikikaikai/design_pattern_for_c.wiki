@@ -34,7 +34,7 @@ Current support:
 - libevent
 - libev
 
-Default: libevent
+Default: order of libevent->epoll->select if exist libraries.
 
 ### API Definition
 
