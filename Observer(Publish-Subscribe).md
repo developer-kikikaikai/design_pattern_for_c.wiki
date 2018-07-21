@@ -81,6 +81,5 @@ After that, notify event by `publisher_publish`.
 Support Linux
 
 I check:
-
-- Ubuntu 18.04 Desktop
-- Cent OS 7.5.1804
+- Ubuntu(18.04 Desktop)
+- Cent OS(7.5.1804)
