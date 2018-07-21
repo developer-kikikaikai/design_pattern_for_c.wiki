@@ -24,7 +24,8 @@ Please see [here](https://qiita.com/developer-kikikaikai/items/3e4e950dd1ebd2050
 
 ### API Definition
 
-Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/flyweight/include/flyweight.h)
+Please see [Doxygen](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/flyweight_8h.html).
+Raw code is [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/flyweight/include/flyweight.h)
 
 ### How to use:
 
@@ -64,4 +65,4 @@ Support Linux
 I check:
 - Ubuntu 18.04 Desktop
 - Ubuntu 14.04 Desktop
-- Cent OS5.1 Desktop
+- Cent OS 7.5.1804
