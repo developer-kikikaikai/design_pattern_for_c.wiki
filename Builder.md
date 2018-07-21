@@ -121,7 +121,7 @@ struct device_plugin_interface {
 - User side:
     - IP? Devie? I don't know. It is up to `lower_layer_director`!
 
-[sample user side code](https://github.com/developer-kikikaikai/design_pattern_for_c/tree/master/builder/test) and [plugin, conf](https://github.com/developer-kikikaikai/design_pattern_for_c/tree/master/builder/sample_plugin)
+[sample user side code](https://github.com/developer-kikikaikai/design_pattern_for_c/tree/master/builder/test) and [plugin](https://github.com/developer-kikikaikai/design_pattern_for_c/tree/master/builder/sample_plugin), [conf](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/builder/conf/sample.conf)
 
 This is sample, so real device can't work this plugin :)
 
