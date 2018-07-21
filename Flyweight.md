@@ -63,6 +63,5 @@ You can use `Singleton` to call `flyweight_factory_new` with `equall_operand` wh
 Support Linux
 
 I check:
-- Ubuntu 18.04 Desktop
-- Ubuntu 14.04 Desktop
-- Cent OS 7.5.1804
+- Ubuntu(18.04 Desktop)
+- Cent OS(7.5.1804)
