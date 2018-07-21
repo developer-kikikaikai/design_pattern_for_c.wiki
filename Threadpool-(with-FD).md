@@ -34,8 +34,8 @@ Current support:
 - libevent
 - libev
 
-Default: order of libevent->epoll->select if exist libraries.
-Note: libev plugin is GPL, so if you use libev plugin clearly, threadpool library's license changes GPL too.
+- Default: order of libevent->epoll->select if exist libraries.
+- Note: libev plugin is GPL, so if you use libev plugin clearly, threadpool library's license changes GPL too.
 
 ### API Definition
 
