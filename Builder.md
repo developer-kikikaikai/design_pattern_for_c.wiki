@@ -26,7 +26,8 @@ Please see [here](https://qiita.com/developer-kikikaikai/items/1b42e7a5f96e3766c
 
 ### API Definition
 
-Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/builder/include/lower_layer_director.h)
+Please see [Doxygen](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/dir_938087f6682b887e646b2ed5f222ad83.html).
+Raw code is [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/builder/include/lower_layer_director.h)
 
 #### How to use:
 
@@ -60,9 +61,7 @@ Creating an interface class definition is in [lower_layer_builder.h](https://git
 If a plugin library has interfaces which can use after `lower_layer_director_construct`, please create instance by using `lower_layer_builder_instance_new`.
 This builder library provides this interface class instance by the LowerLayerDirector member `lower_layer_interface`.
 
-
 ### **sample**
-
 
 Situation:
 By using this builder library, User initialize IP address and control connect/disconnect by using a plugin interface.
@@ -88,7 +87,7 @@ And this initialize parameter will set by a plugin side, User only call `lower_l
 
 Ex: initialize parameter definition: You can separate definition related to plugins.
 
-```C:
+```C
 typedef struct ossupport_device_ {
         char device_name[64];
         char ipaddress[64];
