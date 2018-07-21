@@ -95,6 +95,5 @@ static void * test_msgdata_deep_copy(void * base, size_t base_length) {
 Support Linux
 
 I check:
-
-- Ubuntu 18.04 Desktop
-- Cent OS 7.5.1804
+- Ubuntu(18.04 Desktop)
+- Cent OS(7.5.1804)
