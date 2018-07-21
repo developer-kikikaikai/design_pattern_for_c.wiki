@@ -116,7 +116,7 @@ Note that you have to call `event_tpool_del` before close FD.
 	}
 ```
 
-### Other:
+### Other:event algorithm 
 
 You can choose event algorithm at new API.
 Now support select, epoll, libevent and libev API.
@@ -129,6 +129,11 @@ If you use libev, you have to install libev4 (event2).
 apt install libev4
 
 If you want to disable some plugins, please set `./configure --disable-threadpool-XXX`.
+
+### Other:FD
+
+- Currently, this library support under 4096 number FD.
+- If you want to use many FDs, please change value of ulimits (default: 1024)
 
 ### Operating environment
 
