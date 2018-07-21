@@ -24,7 +24,7 @@ Please see [here](https://qiita.com/developer-kikikaikai/items/be5539157f0dcd104
 
 ### API Definition
 
-Please see [Doxygen](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/prototype_8h.html)
+Please see [Doxygen](https://developer-kikikaikai.github.io/design_pattern_for_c_doc/docs/prototype_8h.html).
 Raw code is [here](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/prototype/include/prototype.h)
 
 ### How to use:
