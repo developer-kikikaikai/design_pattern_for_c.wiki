@@ -134,4 +134,5 @@ If you want to disable some plugins, please set `./configure --disable-threadpoo
 Support Linux
 
 I check:
-- Ubuntu 18.04 Desktop
+- Ubuntu(18.04 Desktop)
+- Cent OS(7.5.1804)
