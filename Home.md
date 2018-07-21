@@ -135,17 +135,16 @@ If you want to see detail of code, please see [doxgen file in here](https://deve
 
 # Introduce of usage examples
 
-I try to modify [lighttpd](https://github.com/lighttpd/lighttpd1.4) (which is light memory/cpu/speed httpd server) by using this package.
+I try to modify [lighttpd](https://github.com/lighttpd/lighttpd1.4) (which is light memory/cpu/speed httpd server) for using this package.
 And I success to do following:
 
-- Multithreaded for connections by using threadpool and state machine
+- Multi-thread connection by using threadpool and state machine
 - Faster access of memory by using memorypool
 - Reuse same header types by using flyweight
 - Register some settings and clone it by using prototype.
 - Communication between main and connections by observer.
 
-It's 
 Other libraries is not better to use for it, so I only write test code for other.
 
-sample code is [here](https://github.com/developer-kikikaikai/lighttpd_multithread) .
-(lighttpd_multithread is only for sample, please care it).
+This sample code is [here](https://github.com/developer-kikikaikai/lighttpd_multithread) .
+(lighttpd_multithread is only for sample, please care it.)
