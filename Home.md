@@ -146,5 +146,5 @@ And I success to do following:
 
 Other libraries is not better to use for it, so I only write test code for other.
 
-This sample code is [here](https://github.com/developer-kikikaikai/lighttpd_multithread) .
+This sample repository is [here](https://github.com/developer-kikikaikai/lighttpd_multithread) .
 (lighttpd_multithread is only for sample, please care it.)
