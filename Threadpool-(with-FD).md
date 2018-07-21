@@ -59,7 +59,7 @@ This sample use `socketpair` and `eventfd` to check FD event in `test_tpoll_stan
 At first, please create EventTPoolManager .
 
 ```C:main.c
-	EventTPoolManager tpool = event_tpool_manager_new(3, 0);
+	EventTPoolManager tpool = event_tpool_manager_new(3, 0, NULL);
 ```
 
 After that, create fd and add event. eventflag can set or value of `EV_TPOOL_READ`, `EV_TPOOL_WRITE` and `EV_TPOOL_HUNGUP `.
