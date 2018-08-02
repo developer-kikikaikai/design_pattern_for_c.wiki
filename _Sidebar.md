@@ -9,6 +9,7 @@
 - [Observer(Publish-Subscribe)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Observer(Publish-Subscribe))
 - [State (and StateMachine)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/State-and-StateMachine)
 - [Prototype](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Prototype)
+- [Memento](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Mement)
 - [Threadpool (with FD)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Threadpool-(with-FD))
 
 ### Supported libraries of famous design
@@ -28,7 +29,6 @@ Now I don't write wiki, only add link of Japanese website **Qiita**.
 - [Proxy](https://qiita.com/developer-kikikaikai/items/5faf3d1f3671c0c10f5c)
 - Command
 - [Mediator](https://qiita.com/developer-kikikaikai/items/5167b974a27bf8d775b8)
-- Memento
 - Strategy
 - Template Method
 - Visitor
