@@ -1,5 +1,3 @@
-Welcome to the design_pattern_for_c package wiki
-
 # What's design_pattern_for_c?
   Libraries package for Linux C language to show some design patterns.
 
@@ -17,44 +15,43 @@ Welcome to the design_pattern_for_c package wiki
 
   Before build:
   1. Please install gcc, autoconf libtool
-     Debian: `apt install autoconf libtool`
-     Redhat: `yum install gcc autoconf libtool`
+     Debian: apt install autoconf libtool
+     Redhat: yum install gcc autoconf libtool
 
   2. Please install libevent if you want to use plugin of libevent.
-     Debian: `apt install libevent-dev`
-     Redhat: `yum install libev libevent-devel` (include libevent)
+     Debian: apt install libevent-dev
+     Redhat: yum install libev libevent-devel (include libevent)
 
-     If you don't want to use it, please add configure option `--disable-threadpool-libevent`
+     If you don't want to use it, please add configure option --disable-threadpool-libevent
 
   3. Please install libev if you want to use plugin of libev. (Please care this plugin libevent_if_libev is GPL License).
-     Debian: `apt install libev4`
-     Redhat: `yum install libev libev-devel`
+     Debian: apt install libev4
+     Redhat: yum install libev libev-devel
 
-     If you don't want to use it, please add configure option `--disable-threadpool-libev`
+     If you don't want to use it, please add configure option --disable-threadpool-libev    
 
   Build:
-  1. `./configure`
-     (or `./configure --disable-threadpool-libev --disable-threadpool-libevent`)
-  2. `make`
-  3. `sudo make install`
+  1. ./configure
+     (or ./configure --disable-threadpool-libev --disable-threadpool-libevent)
+  2. make
+  3. sudo make install
 
-  If you failed to make, as "[aclocal.m4]" error, please call `./autogen.sh` before calling configure.
+  If you failed to make, as "[aclocal.m4]" error, please call ./autogen.sh before calling configure.
 
-  Headers and libraries are installed in prefix dir (default: `/usr/local/`)
+  Headers and libraries are installed in prefix dir (default: /usr/local/)
 
   Option:
-  - You can choose to disable package libraries with `--without-XXX` option.
-    Ex. `./configure --without-builder`
+  - You can choose to disable package libraries with --without-XXX option.
+    Ex. ./configure --without-builder
 
  - I checked Debian=> Ubuntu 18.04, Redhat=>CentOS 7.5.1804
 
 # Latest Version 
- v0.0.1 pre-release, 1.0.0 soon.
+ Stable: V1.00
  Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c/releases).
 
-# Support libraries
-
-latest version
+ Current: master code
+ Please see [here](https://github.com/developer-kikikaikai/design_pattern_for_c)
 
 # Support libraries
 
@@ -67,45 +64,46 @@ latest version
 - Threadpool (with File disctriptor)
 - Memorypool
 - Prototype
+- Mement
+
+Almost of other pattern will create sample.
 
 # Detail: all design pattern libraries
-
-*Not yet* means planning now
 
 Related to Create:
 
   |name            |support| exist sample  |  other             |
   |:---------------|:-----:|:-------------:|:------------------:|
-  |[Builder](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Builder)         |  Yes  | see builder code  |                    |
-  |[Singleton](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Flyweight#other-singleton)       |  Yes  | see flyweight code | wrap in Flyweight  |
-  |[Prototype](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Prototype)       |  Yes  | see prototype code |                    |
+  |Builder         |  Yes  | see builder   |                    |
+  |Singleton       |  Yes  | see flyweight | wrap in Flyweight  |
+  |Prototype       |  Yes  | see prototype |                    |
   |Abstract Factory|  No   | create future |                    |
   |Factory Method  |  No   | create future |                    |
 
 Related to Construct:
 
-  |name            |support| exist sample  |  other                                     |
-  |:---------------|:-----:|:-------------:|:------------------------------------------:|
-  |[Flyweight](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Flyweight)      |  Yes  | see flyweight code |                                            |
-  |Adapter         |  No   | create future |                                            |
-  |Bridge          |  No   | create future |                                            |
-  |Composite       |  No   |   No          | Please use a tree or a list as dp_list.h   |
-  |Decorator       |  No   | create future |                                            |
-  |Facade          |  No   | create future |                                            |
-  |Proxy           |  No   | see proxy code     | Please switch by library/dlopen/LD_PRELOAD |
+  |name            |support| exist sample    |  other                                     |
+  |:---------------|:-----:|:---------------:|:------------------------------------------:|
+  |Flyweight       |  Yes  | see flyweight   |                                            |
+  |Adapter         |  No   | create future   |                                            |
+  |Bridge          |  No   | create future   |                                            |
+  |Composite       |  No   |   No            | Please use a tree or a list as dp_list.h   |
+  |Decorator       |  No   | create future   |                                            |
+  |Facade          |  No   | create future   |                                            |
+  |Proxy           |  No   | see other repos | Switch by library/dlopen/LD_PRELOAD        |
 
 Related to Behavior:
 
   |name                        |support| exist sample              |  other                        |
   |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
-  |[Chain of Responsibility](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Chain-of-Responsibility)     |  Yes  | see chain_of_responsibility code |                               |
-  |[Observer(Publish-Subscribe)](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Observer(Publish-Subscribe)) |  Yes  | see publisher code            |                               |
-  |[State](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/State-and-StateMachine)                       |  Yes  | see state code                 | State and StateMachine lib    |
-  |Command                     |Not yet| create future             |                               |
-  |Mediator                    |  No   | see mediator code                               |                               |
+  |Chain of Responsibility     |  Yes  | see ChainOfResponsibility |                               |
+  |Observer(Publish-Subscribe) |  Yes  | see publisher <br> or combination_sample/publisher_with_fd ||
+  |State                       |  Yes  | see state                 | State and StateMachine lib    |
+  |Command                     |  No   | see other repos           |                               |
+  |Mediator                    |  No   | see other repos           |                               |
   |Interpreter                 |  No   | No                        | There is no skill             |
   |Iterator                    |  No   | No                        | Please use list as dp_list.h  |
-  |Memento                     |  No   | create future             |                               |
+  |Memento                     |  Yes  | see mement                |                               |
   |Strategy                    |  No   | create future             |                               |
   |Template Method             |  No   | Not yet                   |                               |
   |Visitor                     |  No   | create future             |                               |
@@ -114,15 +112,17 @@ Related to Multi thread:
 
   |name                        |support| exist sample              |  other                        |
   |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
-  |[Threadpool](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/Threadpool-(with-FD))                  |  Yes  | see threadpool code                             |                               |
+  |Threadpool                  |  Yes  | see threadpool            |                               |
 
 Other:
 
   |name                        |support| exist sample              |  other                        |
   |:---------------------------|:-----:|:-------------------------:|:-----------------------------:|
-  |[Memorypool](https://github.com/developer-kikikaikai/design_pattern_for_c/wiki/MemoryPool)                  |  Yes  | see memorypool  code                            | Also it can use as Prototype  |
+  |Memorypool                  |  Yes  | see memorypool            | Also it can use as Prototype  |
 
   If you want to see detail, please see [here](https://qiita.com/developer-kikikaikai/items/8e7858c130c8ae8df488) (Japanese website) 
+
+  Sample without support is in [here](https://github.com/developer-kikikaikai/design_patter_for_c_appendix).
 
 # Detail of libraries code
 
@@ -130,8 +130,7 @@ If you want to see detail of code, please see [doxgen file in here](https://deve
 
 # License
   Almost of this software is released under the MIT License, see [LICENSE file in this package](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/LICENSE).
-
-  Only libevent_if_libev.so plugin is released under the GNU General Public License ("GPL") version 2 or any later version. Please see [LICENSE.GPL](https://github.com/developer-kikikaikai/design_pattern_for_c/blob/master/LICENSE.GPL)
+  Only libevent_if_libev plugin is released under the GNU General Public License ("GPL") version 2 or any later version. Please see LICENSE.GPL
 
 # Introduce of usage examples
 
@@ -148,8 +147,3 @@ Other libraries is not better to use for it, so I only write test code for other
 
 This sample repository is [here](https://github.com/developer-kikikaikai/lighttpd_multithread) .
 (lighttpd_multithread is only for sample, please care it.)
-
-
-# Support
-
-If there is some question, please create issue for it.
