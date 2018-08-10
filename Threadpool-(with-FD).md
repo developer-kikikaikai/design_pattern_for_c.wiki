@@ -135,6 +135,22 @@ If you want to disable some plugins, please set `./configure --disable-threadpoo
 - Currently, this library support under 4096 number FD.
 - If you want to use many FDs, please change value of ulimits (default: 1024)
 
+To use max num of fd, please update /etc/sysctl.conf
+
+```
+net.ipv4.tcp_max_syn_backlog = 8192
+net.core.somaxconn=8192
+```
+
+and update /etc/security/limits.conf like
+
+```
+*    soft nofile 8192
+*    hard nofile 8192
+root soft nofile 8192
+root hard nofile 8192
+```
+
 ### Operating environment
 
 Support Linux
